@@ -35,10 +35,10 @@ style.css: Includes the styles for the application.
 script.js: Implements the functionality of the to-do list.
 
 ## Future Enhancements
-(1) Enable persistent storage of tasks using local storage or a database.
-(2) Include a due date for tasks.
-(3) Add email reminders or push notifications for pending tasks.
-(4) Search tasks
+1. Enable persistent storage of tasks using local storage or a database.
+2. Include a due date for tasks.
+3. Add email reminders or push notifications for pending tasks.
+4. Search tasks
 
 ## Author
 Developed by Sampada Shekhar.
