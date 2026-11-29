@@ -21,7 +21,7 @@ A simple and lightweight To-Do List app built with HTML, CSS, and JavaScript to 
 ## How to Use
 
 1. Clone or download the repository.
-  git clone https://github.com/<your-username>/To-Do-List.git
+  git clone https://github.com/<i>your-username</i>/To-Do-List.git
    
 2. Navigate to the project directory:
    cd To-Do-List
